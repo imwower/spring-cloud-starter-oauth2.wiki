@@ -25,3 +25,7 @@
     ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/3.png)
 
     ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/4.png)
+
+   1.4 得到授权码：
+    
+    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/5.png)
