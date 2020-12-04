@@ -5,7 +5,7 @@
 
     1.2 弹出的页面中，输入`Token Name`
 
-```
+    ```
         Grant Type选择：Authorization Code
         Callback URL: http://localhost       #这个为client的redirectUris
         Auth URL: http://localhost:7775/oauth/authorize
@@ -14,6 +14,14 @@
         Client Secret: password
         Scope: all
         Client Authentication： Send client credentials in body
-```
-        然后点击“Request Token”
-        ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/2.png)
+    ```
+
+    1.3 然后点击“Request Token”：
+
+    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/2.png)
+
+    1.4 弹出的页面中，输入账号密码：user/user：
+
+    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/3.png)
+
+    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/4.png)
