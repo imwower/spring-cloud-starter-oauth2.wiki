@@ -1,4 +1,5 @@
-1. 使用postman访问授权接口：
+## 1. 使用postman访问授权接口：
+
 ```
     POST /oauth/token HTTP/1.1
     Host: localhost:7775
@@ -8,10 +9,11 @@
 
     grant_type=client_credentials&scope=all&username=user&password=user
 ```
-    设置界面：
 
-    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/10.png)
 
-    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/11.png)
+## 2. 设置界面：
+   ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/10.png)
 
-    ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/12.png)
+   ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/11.png)
+
+   ![获取授权](/imwower/spring-cloud-starter-oauth2/wiki/12.png)
