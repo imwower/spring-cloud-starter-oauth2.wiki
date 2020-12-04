@@ -19,4 +19,4 @@ Welcome to the spring-cloud-starter-oauth2 wiki!
             <artifactId>spring-cloud-starter-oauth2</artifactId>
         </dependency>
 ```
-其他内容查看
+其他内容查看：[pom.xml](blob/main/pom.xml)
