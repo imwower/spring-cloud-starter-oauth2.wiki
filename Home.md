@@ -76,4 +76,6 @@ public class ResourceServerConfig extends ResourceServerConfigurerAdapter {
 }
 
 ```
-添加`AuthorizationServerConfig`
+添加`AuthorizationServerConfig` [AuthorizationServerConfig.java](/imwower/spring-cloud-starter-oauth2/blob/main/src/main/java/com/example/springcloudstarteroauth2/config/AuthorizationServerConfig.java)
+
+启动应用，然后使用postman获取授权：[使用postman获取授权](使用postman获取授权)
